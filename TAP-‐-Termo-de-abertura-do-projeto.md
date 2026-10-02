@@ -126,13 +126,13 @@ O projeto será desenvolvido como parte do Projeto Profissional de Software do c
 
 | Marco | Descrição | Data Prevista |
 | :--- | :--- | :---: |
-| **Início do Projeto** | Definição da proposta e organização inicial da equipe | 24/08/2026 |
-| **Levantamento de Requisitos** | Definição dos requisitos funcionais e não funcionais | 24/08/2026 |
-| **Conclusão da TAP** | Finalização da documentação inicial do projeto | 20/09/2026 |
-| **Conclusão da Modelagem** | Finalização do MER/DER e arquitetura do sistema | 27/09/2026 |
-| **Conclusão dos Protótipos** | Finalização das principais telas web e mobile no Figma | 04/10/2026 |
-| **Desenvolvimento do Banco de Dados** | Implementação da estrutura e relacionamentos do banco | 11/10/2026 |
-| **Conclusão do Back-end** | Implementação da API e principais regras de negócio | 25/10/2026 |
+| **Início do Projeto** | Definição da proposta e organização inicial da equipe | 14/08/2026 |
+| **Levantamento de Requisitos** | Definição dos requisitos funcionais e não funcionais | 18/08/2026 |
+| **Conclusão da TAP** | Finalização da documentação inicial do projeto | 18/09/2026 |
+| **Conclusão da Modelagem** | Finalização do MER/DER e arquitetura do sistema | 24/09/2026 |
+| **Conclusão dos Protótipos** | Finalização das principais telas web e mobile no Figma | 28/09/2026 |
+| **Desenvolvimento do Banco de Dados** | Implementação da estrutura e relacionamentos do banco | 02/10/2026 |
+| **Conclusão do Back-end** | Implementação da API e principais regras de negócio | 01/10/2026 |
 | **Conclusão do Front-end** | Implementação das principais interfaces web | 01/11/2026 |
 | **Conclusão do Mobile** | Implementação das principais funcionalidades da aplicação mobile | 01/11/2026 |
 | **Implementação da IA** | Integração dos recursos de inteligência artificial | 08/11/2026 |
